@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LA PELOTA QUE SE IBA CON LAS NUBES · Biblioteca Mágica</title>
+  <meta name="description" content="Cuento 12 de la Biblioteca Mágica para primer grado: LA PELOTA QUE SE IBA CON LAS NUBES.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Colores de este cuento (los mismos del lomo en la biblioteca) */
+    :root { --c1: #74C7EC; --c2: #C77DFF; --c3: #FF6B9D; }
+  </style>
+</head>
+<body>
+
+  <div class="cielo" aria-hidden="true"><div class="estrellas capa1"></div><div class="estrellas capa2"></div></div>
+
+  <!-- ============ BARRA SUPERIOR ============ -->
+  <header class="barra">
+    <a class="btn btn--icono btn--biblioteca" href="../index.html" title="Volver a la biblioteca" aria-label="Volver a la biblioteca">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h3v16H4zm5 0h3v16H9zm5.2.6 2.9-.8 4.1 15.5-2.9.8z"/></svg>
+    </a>
+    <p class="barra__titulo"><span class="barra__emoji">⚽</span> LA PELOTA QUE SE IBA CON LAS NUBES</p>
+    <button id="btnPantalla" class="btn btn--icono" type="button" title="Pantalla completa" aria-label="Pantalla completa">
+      <svg class="ico-abrir" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg>
+      <svg class="ico-cerrar" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h2v6H4V8h4zm6 0h2v4h4v2h-6zM4 14h6v6H8v-4H4zm10 0h6v2h-4v4h-2z"/></svg>
+    </button>
+  </header>
+
+  <!-- ============ LIBRO ============ -->
+  <main id="escenario" class="escenario">
+    <div id="soporte" class="soporte">
+      <div id="libro" class="libro">
+
+        <!-- TAPA -->
+        <div class="page tapa" data-density="hard">
+          <img class="tapa__img" src="portada.png" alt="Tapa del cuento LA PELOTA QUE SE IBA CON LAS NUBES">
+        </div>
+
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion01.jpg" alt="Ilustración 1 del cuento La pelota que se iba con las nubes" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>EN LA CANCHA DEL BARRIO PASABA ALGO EXTRAÑO.</p>
+            <p>LA PELOTA NO SIEMPRE VOLVÍA ENSEGUIDA.</p>
+            </div>
+            <span class="num">1 / 10</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion02.jpg" alt="Ilustración 2 del cuento La pelota que se iba con las nubes" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>CUANDO ALGUIEN LA PATEABA FUERTE, MUY FUERTE, SUBÍA MÁS DE LO QUE DEBERÍA.</p>
+            <p>SUBÍA HASTA QUE EL SOL LA HACÍA BRILLAR.</p>
+            </div>
+            <span class="num">2 / 10</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion03.jpg" alt="Ilustración 3 del cuento La pelota que se iba con las nubes" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>SUBÍA HASTA QUE PARECÍA UN PUNTO.</p>
+            <p>Y DESPUÉS... DESAPARECÍA.</p>
+            <p>NO CAÍA. NO REBOTABA. NO SE VEÍA.</p>
+            </div>
+            <span class="num">3 / 10</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion04.jpg" alt="Ilustración 4 del cuento La pelota que se iba con las nubes" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>EL JUEGO SE QUEDABA QUIETO.</p>
+            <p>TODOS MIRABAN HACIA ARRIBA.</p>
+            <p>EL CIELO, ENORME, HACÍA COMO QUE NO SABÍA NADA.</p>
+            </div>
+            <span class="num">4 / 10</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion05.jpg" alt="Ilustración 5 del cuento La pelota que se iba con las nubes" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>PERO LAS NUBES SÍ.</p>
+            <p>A VECES SE MOVÍAN DESPACIO.</p>
+            <p>A VECES SE JUNTABAN.</p>
+            <p>A VECES SE SEPARABAN COMO SI ESCONDIERAN ALGO.</p>
+            </div>
+            <span class="num">5 / 10</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion06.jpg" alt="Ilustración 6 del cuento La pelota que se iba con las nubes" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>NADIE LO VIO CLARAMENTE, PERO TODOS ESTABAN SEGUROS:</p>
+            <p>LAS NUBES SE QUEDABAN CON LA PELOTA.</p>
+            <p>LA SOSTENÍAN UN RATO.</p>
+            </div>
+            <span class="num">6 / 10</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion07.jpg" alt="Ilustración 7 del cuento La pelota que se iba con las nubes" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>LA EMPUJABAN ENTRE ELLAS.</p>
+            <p>LA HACÍAN RODAR POR EL BORDE DEL CIELO.</p>
+            <p>ABAJO, EN LA CANCHA, ESPERABAN.</p>
+            </div>
+            <span class="num">7 / 10</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion08.jpg" alt="Ilustración 8 del cuento La pelota que se iba con las nubes" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>EL PASTO SE MOVÍA CON EL VIENTO.</p>
+            <p>UNA ZAPATILLA RASPABA LA TIERRA.</p>
+            <p>ALGUIEN DECÍA: “¿Y SI NO VUELVE?”</p>
+            </div>
+            <span class="num">8 / 10</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion09.jpg" alt="Ilustración 9 del cuento La pelota que se iba con las nubes" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>SIEMPRE VOLVÍA.</p>
+            <p>CAÍA GIRANDO, LENTA, COMO SI NO TUVIERA APURO.</p>
+            <p>A VECES PARECÍA MÁS FRÍA. A VECES MÁS LIVIANA.</p>
+            <p>A VECES DISTINTA.</p>
+            </div>
+            <span class="num">9 / 10</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion10.jpg" alt="Ilustración 10 del cuento La pelota que se iba con las nubes" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--media">
+            <p>DESPUÉS DE ESO, NADIE VOLVIÓ A PATEAR SIN MIRAR EL CIELO.</p>
+            <p>PORQUE EN ESA CANCHA HABÍA DOS JUEGOS:</p>
+            <p>EL QUE SE VEÍA...</p>
+            <p>Y EL QUE OCURRÍA ARRIBA, ENTRE LAS NUBES.</p>
+            <p>Y NADIE SABÍA CUÁNDO IBAN A DECIDIR JUGAR OTRA VEZ.</p>
+            </div>
+            <span class="num">10 / 10</span>
+          </div>
+        </div>
+
+        <!-- FIN -->
+        <div class="page pagina-fin">
+          <div class="hoja hoja--centro">
+            <span class="fin__emoji" aria-hidden="true">⚽</span>
+            <p class="fin__sello">FIN</p>
+            <p class="fin__titulo">LA PELOTA QUE SE IBA CON LAS NUBES</p>
+          </div>
+        </div>
+
+        <!-- ¿Y AHORA? -->
+        <div class="page pagina-fin">
+          <div class="hoja hoja--centro">
+            <p class="fin__pregunta">¿TE GUSTÓ EL CUENTO?</p>
+            <div class="fin__acciones">
+              <button class="btn btn--accion" type="button" data-ir="inicio">🔁 LEER OTRA VEZ</button>
+              <a class="btn btn--accion btn--claro" href="../index.html">📚 VOLVER A LA BIBLIOTECA</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTRATAPA -->
+        <div class="page tapa tapa--atras" data-density="hard">
+          <div class="contratapa">
+            <span class="contratapa__emoji" aria-hidden="true">⚽</span>
+            <p class="contratapa__titulo">LA PELOTA QUE SE IBA CON LAS NUBES</p>
+            <p class="contratapa__pie">BIBLIOTECA MÁGICA<br>CUENTOS PARA PRIMER GRADO<br>CUENTO 12</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <nav class="nav" aria-label="Navegación del libro">
+    <button id="btnAnterior" class="btn btn--flecha" type="button" aria-label="Página anterior">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg>
+      <span>ANTERIOR</span>
+    </button>
+    <div class="nav__centro">
+      <p id="indicador" class="nav__indicador">TAPA</p>
+      <div class="progreso" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="100">
+        <div id="barraProgreso" class="progreso__barra"></div>
+      </div>
+    </div>
+    <button id="btnSiguiente" class="btn btn--flecha" type="button" aria-label="Página siguiente">
+      <span>SIGUIENTE</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg>
+    </button>
+  </nav>
+
+  <!-- Biblioteca StPageFlip (licencia MIT), incluida localmente -->
+  <script src="lib/page-flip.browser.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

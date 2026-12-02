@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LA TORMENTA Y EL FARO · Biblioteca Mágica</title>
+  <meta name="description" content="Cuento 14 de la Biblioteca Mágica para primer grado: LA TORMENTA Y EL FARO.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Colores de este cuento (los mismos del lomo en la biblioteca) */
+    :root { --c1: #3A86FF; --c2: #74C7EC; --c3: #6BCB77; }
+  </style>
+</head>
+<body>
+
+  <div class="cielo" aria-hidden="true"><div class="estrellas capa1"></div><div class="estrellas capa2"></div></div>
+
+  <!-- ============ BARRA SUPERIOR ============ -->
+  <header class="barra">
+    <a class="btn btn--icono btn--biblioteca" href="../index.html" title="Volver a la biblioteca" aria-label="Volver a la biblioteca">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h3v16H4zm5 0h3v16H9zm5.2.6 2.9-.8 4.1 15.5-2.9.8z"/></svg>
+    </a>
+    <p class="barra__titulo"><span class="barra__emoji">⚓</span> LA TORMENTA Y EL FARO</p>
+    <button id="btnPantalla" class="btn btn--icono" type="button" title="Pantalla completa" aria-label="Pantalla completa">
+      <svg class="ico-abrir" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg>
+      <svg class="ico-cerrar" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h2v6H4V8h4zm6 0h2v4h4v2h-6zM4 14h6v6H8v-4H4zm10 0h6v2h-4v4h-2z"/></svg>
+    </button>
+  </header>
+
+  <!-- ============ LIBRO ============ -->
+  <main id="escenario" class="escenario">
+    <div id="soporte" class="soporte">
+      <div id="libro" class="libro">
+
+        <!-- TAPA -->
+        <div class="page tapa" data-density="hard">
+          <img class="tapa__img" src="portada.png" alt="Tapa del cuento LA TORMENTA Y EL FARO">
+        </div>
+
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion01.jpg" alt="Ilustración 1 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>EL BARCO SALIÓ DEL PUERTO CUANDO EL CIELO TODAVÍA ESTABA CLARO. EL CAPITÁN BRUNO REVISÓ LAS CUERDAS.</p>
+            </div>
+            <span class="num">1 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion02.jpg" alt="Ilustración 2 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>LOS PESCADORES ACOMODARON LAS REDES. TOMÁS MIRABA TODO CON ATENCIÓN. ERA LA PRIMERA VEZ QUE SALÍA TAN LEJOS.</p>
+            </div>
+            <span class="num">2 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion03.jpg" alt="Ilustración 3 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>—¿SIEMPRE SE MUEVE ASÍ? —PREGUNTÓ MIENTRAS EL BARCO SE BALANCEABA SUAVE. —CUANDO ESTÁ TRANQUILO, SÍ —RESPONDIÓ EL CAPITÁN.</p>
+            </div>
+            <span class="num">3 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion04.jpg" alt="Ilustración 4 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>EL MAR PARECÍA DORMIDO. LAS OLAS ERAN BAJAS. EL MOTOR SONABA FIRME. SE ALEJARON DEL PUERTO. EL FARO QUEDÓ PEQUEÑO. DESPUÉS CASI NO SE VIO.</p>
+            </div>
+            <span class="num">4 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion05.jpg" alt="Ilustración 5 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>TOMÁS APOYÓ LAS MANOS EN LA BARANDA. EL AGUA ERA ENORME. NO SE VEÍA EL FINAL. TRABAJARON UN RATO. LAS REDES BAJARON. LAS REDES SUBIERON.</p>
+            </div>
+            <span class="num">5 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion06.jpg" alt="Ilustración 6 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--media">
+            <p>ENTONCES EL VIENTO CAMBIÓ. PRIMERO MOVIÓ APENAS EL AGUA. DESPUÉS EMPUJÓ MÁS FUERTE. TOMÁS MIRÓ EL CIELO. —CAPITÁN... ESTÁ MÁS OSCURO. EL CAPITÁN BRUNO TAMBIÉN LO VIO. — GUARDEN LAS REDES. AHORA.</p>
+            </div>
+            <span class="num">6 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion07.jpg" alt="Ilustración 7 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--media">
+            <p>LA PRIMERA GOTA CAYÓ SOBRE LA CUBIERTA. DESPUÉS OTRA. DESPUÉS MUCHAS. LA LLUVIA GOLPEABA FUERTE. EL VIENTO SILBABA ENTRE LOS MÁSTILES. UN RAYO ILUMINÓ EL MAR. UN TRUENO HIZO VIBRAR EL BARCO.</p>
+            </div>
+            <span class="num">7 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion08.jpg" alt="Ilustración 8 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--media">
+            <p>TOMÁS SE SUJETÓ DE UNA CUERDA. UNA OLA GOLPEÓ DE COSTADO. EL BARCO SE INCLINÓ. EL AGUA CORRIÓ POR EL PISO. —¡ADENTRO, TOMÁS! —GRITÓ UNO DE LOS PESCADORES. PERO TOMÁS NO LLORÓ. NO GRITÓ.</p>
+            </div>
+            <span class="num">8 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion09.jpg" alt="Ilustración 9 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--media">
+            <p>MIRÓ AL CAPITÁN. EL CAPITÁN BRUNO SOSTENÍA EL TIMÓN CON FUERZA. MIRABA SIEMPRE HACIA ADELANTE. OTRA OLA. MÁS GRANDE. EL BARCO SUBIÓ. BAJÓ. CRUJIÓ. —TRANQUILO —DIJO EL CAPITÁN SIN DEJAR DE MIRAR EL MAR—. ESTE BARCO SABE VOLVER.</p>
+            </div>
+            <span class="num">9 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion10.jpg" alt="Ilustración 10 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--media">
+            <p>LA TORMENTA SIGUIÓ UN RATO MÁS. LLUVIA. VIENTO. RAYOS. DESPUÉS, POCO A POCO, EL RUIDO FUE BAJANDO. EL VIENTO PERDIÓ FUERZA. LA LLUVIA SE HIZO MÁS FINA. TOMÁS SALIÓ OTRA VEZ A LA CUBIERTA.</p>
+            </div>
+            <span class="num">10 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion11.jpg" alt="Ilustración 11 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>—MIRÁ —DIJO UNO DE LOS PESCADORES. A LO LEJOS SE VEÍA UNA LUZ. PEQUEÑA. FIRME. ENCENDIDA. EL FARO. EL BARCO AVANZÓ HACIA ESA LUZ.</p>
+            </div>
+            <span class="num">11 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion12.jpg" alt="Ilustración 12 del cuento La tormenta y el faro" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--media">
+            <p>CUANDO ENTRARON AL PUERTO, EL AGUA ESTABA CASI QUIETA. TOMÁS MIRÓ EL MAR UNA ÚLTIMA VEZ. YA NO ESTABA OSCURO. EL CAPITÁN BRUNO LE APOYÓ UNA MANO EN EL HOMBRO. —EL MAR CAMBIA —DIJO—. PERO SIEMPRE HAY UNA LUZ PARA VOLVER. TOMÁS MIRÓ EL FARO. Y SUPO QUE QUERÍA VOLVER A NAVEGAR.</p>
+            </div>
+            <span class="num">12 / 12</span>
+          </div>
+        </div>
+
+        <!-- FIN -->
+        <div class="page pagina-fin">
+          <div class="hoja hoja--centro">
+            <span class="fin__emoji" aria-hidden="true">⚓</span>
+            <p class="fin__sello">FIN</p>
+            <p class="fin__titulo">LA TORMENTA Y EL FARO</p>
+          </div>
+        </div>
+
+        <!-- ¿Y AHORA? -->
+        <div class="page pagina-fin">
+          <div class="hoja hoja--centro">
+            <p class="fin__pregunta">¿TE GUSTÓ EL CUENTO?</p>
+            <div class="fin__acciones">
+              <button class="btn btn--accion" type="button" data-ir="inicio">🔁 LEER OTRA VEZ</button>
+              <a class="btn btn--accion btn--claro" href="../index.html">📚 VOLVER A LA BIBLIOTECA</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTRATAPA -->
+        <div class="page tapa tapa--atras" data-density="hard">
+          <div class="contratapa">
+            <span class="contratapa__emoji" aria-hidden="true">⚓</span>
+            <p class="contratapa__titulo">LA TORMENTA Y EL FARO</p>
+            <p class="contratapa__pie">BIBLIOTECA MÁGICA<br>CUENTOS PARA PRIMER GRADO<br>CUENTO 14</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <nav class="nav" aria-label="Navegación del libro">
+    <button id="btnAnterior" class="btn btn--flecha" type="button" aria-label="Página anterior">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg>
+      <span>ANTERIOR</span>
+    </button>
+    <div class="nav__centro">
+      <p id="indicador" class="nav__indicador">TAPA</p>
+      <div class="progreso" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="100">
+        <div id="barraProgreso" class="progreso__barra"></div>
+      </div>
+    </div>
+    <button id="btnSiguiente" class="btn btn--flecha" type="button" aria-label="Página siguiente">
+      <span>SIGUIENTE</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg>
+    </button>
+  </nav>
+
+  <!-- Biblioteca StPageFlip (licencia MIT), incluida localmente -->
+  <script src="lib/page-flip.browser.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
