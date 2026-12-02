@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>EL ÚLTIMO RAYO DE LA TARDE · Biblioteca Mágica</title>
+  <meta name="description" content="Cuento 15 de la Biblioteca Mágica para primer grado: EL ÚLTIMO RAYO DE LA TARDE.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Colores de este cuento (los mismos del lomo en la biblioteca) */
+    :root { --c1: #6BCB77; --c2: #FFD93D; --c3: #FF9F1C; }
+  </style>
+</head>
+<body>
+
+  <div class="cielo" aria-hidden="true"><div class="estrellas capa1"></div><div class="estrellas capa2"></div></div>
+
+  <!-- ============ BARRA SUPERIOR ============ -->
+  <header class="barra">
+    <a class="btn btn--icono btn--biblioteca" href="../index.html" title="Volver a la biblioteca" aria-label="Volver a la biblioteca">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h3v16H4zm5 0h3v16H9zm5.2.6 2.9-.8 4.1 15.5-2.9.8z"/></svg>
+    </a>
+    <p class="barra__titulo"><span class="barra__emoji">🌳</span> EL ÚLTIMO RAYO DE LA TARDE</p>
+    <button id="btnPantalla" class="btn btn--icono" type="button" title="Pantalla completa" aria-label="Pantalla completa">
+      <svg class="ico-abrir" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg>
+      <svg class="ico-cerrar" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h2v6H4V8h4zm6 0h2v4h4v2h-6zM4 14h6v6H8v-4H4zm10 0h6v2h-4v4h-2z"/></svg>
+    </button>
+  </header>
+
+  <!-- ============ LIBRO ============ -->
+  <main id="escenario" class="escenario">
+    <div id="soporte" class="soporte">
+      <div id="libro" class="libro">
+
+        <!-- TAPA -->
+        <div class="page tapa" data-density="hard">
+          <img class="tapa__img" src="portada.png" alt="Tapa del cuento EL ÚLTIMO RAYO DE LA TARDE">
+        </div>
+
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion01.jpg" alt="Ilustración 1 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>LA CASA DE LA TÍA CLARA TIENE UN PARQUE ENORME. CUANDO LLEGAMOS, NO CAMINAMOS: CORREMOS.</p>
+            </div>
+            <span class="num">1 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion02.jpg" alt="Ilustración 2 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>LOS PRIMOS GRITAMOS NUESTROS NOMBRES DESDE LEJOS. LA ABUELA YA ESTÁ EN LA GALERÍA CON UNA JARRA DE JUGO FRÍO.</p>
+            </div>
+            <span class="num">2 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion03.jpg" alt="Ilustración 3 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>SIEMPRE HAY ALGO RICO ESPERANDO. EL PASTO NOS RASPA LAS RODILLAS. LA HAMACA CHIRRÍA.</p>
+            </div>
+            <span class="num">3 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion04.jpg" alt="Ilustración 4 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>LA PELOTA REBOTA CONTRA EL ÁRBOL GRANDE. JUGAMOS A LA MANCHA. DESPUÉS A LA ESCONDIDA.</p>
+            </div>
+            <span class="num">4 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion05.jpg" alt="Ilustración 5 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>DESPUÉS INVENTAMOS UN TORNEO QUE NADIE QUIERE PERDER. DESDE EL FONDO DEL PARQUE SE VEN LAS MONTAÑAS.</p>
+            </div>
+            <span class="num">5 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion06.jpg" alt="Ilustración 6 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>A LA TARDE SE PONEN NARANJAS. DESPUÉS ROSADAS. DESPUÉS VIOLETAS. EL SOL EMPIEZA A BAJAR. —CHICOS... VAYAN PENSANDO EN IR JUNTANDO —DICE LA ABUELA DESDE LA GALERÍA.</p>
+            </div>
+            <span class="num">6 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion07.jpg" alt="Ilustración 7 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--media">
+            <p>PENSANDO. NO DICE “VAYAN JUNTANDO”. DICE “VAYAN PENSANDO”. Y ESO ES PEOR. SEGUIMOS JUGANDO IGUAL. MÁS FUERTE. MÁS RÁPIDO. COMO SI EL SOL PUDIERA QUEDARSE UN RATO MÁS SI NADIE LO MIRARA.</p>
+            </div>
+            <span class="num">7 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion08.jpg" alt="Ilustración 8 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--media">
+            <p>—EL ÚLTIMO PARTIDO —DICE MI PRIMO. —PERO EL ÚLTIMO DE VERDAD —AGREGA MI PRIMA. JUGAMOS ESE ÚLTIMO PARTIDO COMO SI FUERA EL MÁS IMPORTANTE DEL MUNDO. NOS CAEMOS. NOS REÍMOS.</p>
+            </div>
+            <span class="num">8 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion09.jpg" alt="Ilustración 9 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>DISCUTIMOS UNA REGLA QUE NADIE ENTIENDE. EMPATAMOS. SIEMPRE EMPATAMOS CUANDO ES EL ÚLTIMO. EL CIELO YA ESTÁ MÁS OSCURO. LA TÍA PRENDE LA LUZ DE LA GALERÍA.</p>
+            </div>
+            <span class="num">9 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion10.jpg" alt="Ilustración 10 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>AHORA SÍ. NOS QUEDAMOS QUIETOS UN MOMENTO. LA PELOTA EN EL MEDIO DEL PASTO. LA HAMACA MOVIÉNDOSE APENAS. LAS MONTAÑAS YA CASI GRISES.</p>
+            </div>
+            <span class="num">10 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion11.jpg" alt="Ilustración 11 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>NADIE QUIERE SER EL PRIMERO EN AGARRAR LA MOCHILA. PERO ALGUIEN LO HACE. DESPUÉS OTRO. DESPUÉS TODOS. —EL DOMINGO QUE VIENE VOLVEMOS —DICE LA TÍA.</p>
+            </div>
+            <span class="num">11 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion12.jpg" alt="Ilustración 12 del cuento El último rayo de la tarde" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--media">
+            <p>Y ENTONCES YA NO ES TAN TRISTE. PORQUE EL PARQUE NO SE VA. LA CASA NO SE VA. LAS MONTAÑAS TAMPOCO. SUBIMOS AL AUTO MIRANDO PARA ATRÁS. —EL DOMINGO QUE VIENE LLEGAMOS MÁS TEMPRANO —DICE ALGUIEN. Y TODOS SONREÍMOS. PORQUE IRNOS CUESTA. PERO VOLVER ES PARTE DEL JUEGO.</p>
+            </div>
+            <span class="num">12 / 12</span>
+          </div>
+        </div>
+
+        <!-- FIN -->
+        <div class="page pagina-fin">
+          <div class="hoja hoja--centro">
+            <span class="fin__emoji" aria-hidden="true">🌳</span>
+            <p class="fin__sello">FIN</p>
+            <p class="fin__titulo">EL ÚLTIMO RAYO DE LA TARDE</p>
+          </div>
+        </div>
+
+        <!-- ¿Y AHORA? -->
+        <div class="page pagina-fin">
+          <div class="hoja hoja--centro">
+            <p class="fin__pregunta">¿TE GUSTÓ EL CUENTO?</p>
+            <div class="fin__acciones">
+              <button class="btn btn--accion" type="button" data-ir="inicio">🔁 LEER OTRA VEZ</button>
+              <a class="btn btn--accion btn--claro" href="../index.html">📚 VOLVER A LA BIBLIOTECA</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTRATAPA -->
+        <div class="page tapa tapa--atras" data-density="hard">
+          <div class="contratapa">
+            <span class="contratapa__emoji" aria-hidden="true">🌳</span>
+            <p class="contratapa__titulo">EL ÚLTIMO RAYO DE LA TARDE</p>
+            <p class="contratapa__pie">BIBLIOTECA MÁGICA<br>CUENTOS PARA PRIMER GRADO<br>CUENTO 15</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <nav class="nav" aria-label="Navegación del libro">
+    <button id="btnAnterior" class="btn btn--flecha" type="button" aria-label="Página anterior">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg>
+      <span>ANTERIOR</span>
+    </button>
+    <div class="nav__centro">
+      <p id="indicador" class="nav__indicador">TAPA</p>
+      <div class="progreso" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="100">
+        <div id="barraProgreso" class="progreso__barra"></div>
+      </div>
+    </div>
+    <button id="btnSiguiente" class="btn btn--flecha" type="button" aria-label="Página siguiente">
+      <span>SIGUIENTE</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg>
+    </button>
+  </nav>
+
+  <!-- Biblioteca StPageFlip (licencia MIT), incluida localmente -->
+  <script src="lib/page-flip.browser.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

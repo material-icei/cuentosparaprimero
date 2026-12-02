@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>EL CIELO SIEMPRE TIENE ALGO · Biblioteca Mágica</title>
+  <meta name="description" content="Cuento 16 de la Biblioteca Mágica para primer grado: EL CIELO SIEMPRE TIENE ALGO.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Colores de este cuento (los mismos del lomo en la biblioteca) */
+    :root { --c1: #C77DFF; --c2: #3A86FF; --c3: #74C7EC; }
+  </style>
+</head>
+<body>
+
+  <div class="cielo" aria-hidden="true"><div class="estrellas capa1"></div><div class="estrellas capa2"></div></div>
+
+  <!-- ============ BARRA SUPERIOR ============ -->
+  <header class="barra">
+    <a class="btn btn--icono btn--biblioteca" href="../index.html" title="Volver a la biblioteca" aria-label="Volver a la biblioteca">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h3v16H4zm5 0h3v16H9zm5.2.6 2.9-.8 4.1 15.5-2.9.8z"/></svg>
+    </a>
+    <p class="barra__titulo"><span class="barra__emoji">🌙</span> EL CIELO SIEMPRE TIENE ALGO</p>
+    <button id="btnPantalla" class="btn btn--icono" type="button" title="Pantalla completa" aria-label="Pantalla completa">
+      <svg class="ico-abrir" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg>
+      <svg class="ico-cerrar" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h2v6H4V8h4zm6 0h2v4h4v2h-6zM4 14h6v6H8v-4H4zm10 0h6v2h-4v4h-2z"/></svg>
+    </button>
+  </header>
+
+  <!-- ============ LIBRO ============ -->
+  <main id="escenario" class="escenario">
+    <div id="soporte" class="soporte">
+      <div id="libro" class="libro">
+
+        <!-- TAPA -->
+        <div class="page tapa" data-density="hard">
+          <img class="tapa__img" src="portada.png" alt="Tapa del cuento EL CIELO SIEMPRE TIENE ALGO">
+        </div>
+
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion01.jpg" alt="Ilustración 1 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>HAY ALGO QUE NUNCA ME CANSO DE MIRAR: EL CIELO.</p>
+            </div>
+            <span class="num">1 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion02.jpg" alt="Ilustración 2 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>NO IMPORTA SI HAY NUBES O SI YA ES DE NOCHE Y APARECEN LAS ESTRELLAS. SIEMPRE PASA ALGO.</p>
+            </div>
+            <span class="num">2 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion03.jpg" alt="Ilustración 3 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>UNA TARDE ME QUEDÉ MIRANDO LAS NUBES. —¿QUÉ VES? —ME PREGUNTARON.</p>
+            </div>
+            <span class="num">3 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion04.jpg" alt="Ilustración 4 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>—UN AVIÓN —DIJE. PERO UN RATITO DESPUÉS LA NUBE CAMBIÓ.</p>
+            </div>
+            <span class="num">4 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion05.jpg" alt="Ilustración 5 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>—¡AHORA PARECE UN DINOSAURIO! LAS NUBES HACEN ESO. CAMBIAN DE FORMA TODO EL TIEMPO.</p>
+            </div>
+            <span class="num">5 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion06.jpg" alt="Ilustración 6 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>SI UNO MIRA BIEN, SIEMPRE ENCUENTRA ALGO. A VECES UN BARCO. A VECES UN PERRO. A VECES ALGO QUE NADIE MÁS VE.</p>
+            </div>
+            <span class="num">6 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion07.jpg" alt="Ilustración 7 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>CUANDO LLEGA LA NOCHE, EL CIELO TAMBIÉN CAMBIA. LAS NUBES SE VAN Y APARECEN LAS ESTRELLAS. BRILLAN FUERTE.</p>
+            </div>
+            <span class="num">7 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion08.jpg" alt="Ilustración 8 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>A VECES PARECE QUE ESTÁN TAN CERQUITA QUE DAN GANAS DE ESTIRAR LA MANO PARA TOCARLAS. —¡MIREN LA LUNA! —DIJE.</p>
+            </div>
+            <span class="num">8 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion09.jpg" alt="Ilustración 9 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>YO SIEMPRE VEO UN CONEJO DENTRO DE LA LUNA. OTROS DICEN QUE VEN OTRA COSA. PERO ESO ES LO DIVERTIDO. CADA UNO DESCUBRE ALGO DISTINTO.</p>
+            </div>
+            <span class="num">9 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion10.jpg" alt="Ilustración 10 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>LAS ESTRELLAS TAMBIÉN JUEGAN. A VECES SE JUNTAN Y PARECEN HACER CAMINOS EN EL CIELO. SENDEROS DE PUNTITOS BRILLANTES.</p>
+            </div>
+            <span class="num">10 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion11.jpg" alt="Ilustración 11 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>POR ESO ME GUSTA MIRAR PARA ARRIBA. PORQUE EN EL CIELO SIEMPRE HAY ALGO NUEVO PARA DESCUBRIR.</p>
+            </div>
+            <span class="num">11 / 12</span>
+          </div>
+        </div>
+        <div class="page pagina-ilus">
+          <img class="ilus" src="paginas/ilustracion12.jpg" alt="Ilustración 12 del cuento El cielo siempre tiene algo" loading="lazy">
+        </div>
+        <div class="page pagina-texto">
+          <div class="hoja">
+            <div class="texto texto--grande">
+            <p>Y QUIÉN SABE... CAPAZ QUE EN EL PRÓXIMO PESTAÑEO APARECE OTRA COSA.</p>
+            </div>
+            <span class="num">12 / 12</span>
+          </div>
+        </div>
+
+        <!-- FIN -->
+        <div class="page pagina-fin">
+          <div class="hoja hoja--centro">
+            <span class="fin__emoji" aria-hidden="true">🌙</span>
+            <p class="fin__sello">FIN</p>
+            <p class="fin__titulo">EL CIELO SIEMPRE TIENE ALGO</p>
+          </div>
+        </div>
+
+        <!-- ¿Y AHORA? -->
+        <div class="page pagina-fin">
+          <div class="hoja hoja--centro">
+            <p class="fin__pregunta">¿TE GUSTÓ EL CUENTO?</p>
+            <div class="fin__acciones">
+              <button class="btn btn--accion" type="button" data-ir="inicio">🔁 LEER OTRA VEZ</button>
+              <a class="btn btn--accion btn--claro" href="../index.html">📚 VOLVER A LA BIBLIOTECA</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTRATAPA -->
+        <div class="page tapa tapa--atras" data-density="hard">
+          <div class="contratapa">
+            <span class="contratapa__emoji" aria-hidden="true">🌙</span>
+            <p class="contratapa__titulo">EL CIELO SIEMPRE TIENE ALGO</p>
+            <p class="contratapa__pie">BIBLIOTECA MÁGICA<br>CUENTOS PARA PRIMER GRADO<br>CUENTO 16</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <nav class="nav" aria-label="Navegación del libro">
+    <button id="btnAnterior" class="btn btn--flecha" type="button" aria-label="Página anterior">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg>
+      <span>ANTERIOR</span>
+    </button>
+    <div class="nav__centro">
+      <p id="indicador" class="nav__indicador">TAPA</p>
+      <div class="progreso" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="100">
+        <div id="barraProgreso" class="progreso__barra"></div>
+      </div>
+    </div>
+    <button id="btnSiguiente" class="btn btn--flecha" type="button" aria-label="Página siguiente">
+      <span>SIGUIENTE</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg>
+    </button>
+  </nav>
+
+  <!-- Biblioteca StPageFlip (licencia MIT), incluida localmente -->
+  <script src="lib/page-flip.browser.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
